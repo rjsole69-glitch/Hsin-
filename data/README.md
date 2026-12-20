@@ -1,0 +1,1 @@
+Hsin bot database folder
